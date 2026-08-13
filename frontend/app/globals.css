@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+/* ── Dark theme (default) ── */
+:root,
+[data-theme="dark"] {
+  --background: #070A12;
+  --foreground: #F7F9FC;
+  --surface: rgba(255, 255, 255, 0.055);
+  --surface-hover: rgba(255, 255, 255, 0.085);
+  --border: rgba(255, 255, 255, 0.10);
+  --text-primary: #F7F9FC;
+  --text-secondary: #9CA8BA;
+  --accent-primary: #6366f1;
+  --accent-cyan: #06b6d4;
+  --accent-violet: #8b5cf6;
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --ambient-1: rgba(99, 102, 241, 0.08);
+  --ambient-2: rgba(6, 182, 212, 0.06);
+  --grid-color: rgba(255, 255, 255, 0.03);
+  --card: rgba(9, 9, 11, 0.6);
+  --color-critical: #ef4444;
+  --color-high: #f97316;
+  --color-medium: #f59e0b;
+  --color-low: #10b981;
+}
+
+/* ── Light theme ── */
+[data-theme="light"] {
+  --background: #F4F7FB;
+  --foreground: #101828;
+  --surface: rgba(255, 255, 255, 0.70);
+  --surface-hover: rgba(255, 255, 255, 0.88);
+  --border: rgba(15, 23, 42, 0.09);
+  --text-primary: #101828;
+  --text-secondary: #667085;
+  --accent-primary: #4f46e5;
+  --accent-cyan: #0891b2;
+  --accent-violet: #7c3aed;
+  --shadow-glass: 0 8px 32px rgba(15, 23, 42, 0.08);
+  --ambient-1: rgba(79, 70, 229, 0.06);
+  --ambient-2: rgba(8, 145, 178, 0.05);
+  --grid-color: rgba(15, 23, 42, 0.04);
+  --card: rgba(255, 255, 255, 0.75);
+  --color-critical: #dc2626;
+  --color-high: #ea580c;
+  --color-medium: #d97706;
+  --color-low: #059669;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-critical: var(--color-critical);
+  --color-high: var(--color-high);
+  --color-medium: var(--color-medium);
+  --color-low: var(--color-low);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html {
+  color-scheme: dark;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.glass-surface {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-panel {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-glass);
+}
+
+.glass-panel-hover:hover {
+  border-color: color-mix(in srgb, var(--border) 50%, var(--accent-primary));
+  box-shadow: 0 8px 35px color-mix(in srgb, var(--accent-violet) 8%, transparent);
+}
+
+.glass-card {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+.tech-grid {
+  background-image: radial-gradient(var(--grid-color) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.aurora-glow-1 { background: radial-gradient(circle at 0% 0%, var(--ambient-1) 0%, transparent 60%); }
+.aurora-glow-2 { background: radial-gradient(circle at 100% 100%, var(--ambient-2) 0%, transparent 60%); }
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px var(--accent-cyan); border-color: var(--accent-cyan); }
+  50% { box-shadow: 0 0 15px var(--accent-cyan); border-color: #22d3ee; }
+}
+.glow-active { animation: pulse-glow 2s infinite ease-in-out; }
+
+@keyframes border-glow-animated {
+  0%, 100% { border-color: rgba(239, 68, 68, 0.3); }
+  50% { border-color: rgba(239, 68, 68, 0.8); box-shadow: 0 0 10px rgba(239, 68, 68, 0.2); }
+}
+.glow-critical { animation: border-glow-animated 2.5s infinite ease-in-out; }
+
+.react-flow__renderer { background: var(--background) !important; }
+.react-flow__edge-path { stroke: color-mix(in srgb, var(--text-secondary) 40%, transparent) !important; stroke-width: 1.5; }
+.react-flow__edge-path.suspicious { stroke: var(--color-critical) !important; stroke-width: 2.5; stroke-dasharray: 5; }
+
+.scrollbar-thin { scrollbar-width: thin; }

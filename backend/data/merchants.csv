@@ -1,0 +1,303 @@
+id,name,category,risk_score,status,created_at
+MCH-001,Das Ltd Store,Electronics,0.3,ACTIVE,2025-12-30 19:44:08.371660
+MCH-002,Goda-Deshpande Ltd,Retail,0.29,ACTIVE,2025-05-23 19:44:08.371695
+MCH-003,Gaba-Barad Store,Travel,0.01,ACTIVE,2026-03-18 19:44:08.371714
+MCH-004,Dhillon-Karan Ltd,Gambling,0.2,ACTIVE,2026-04-21 19:44:08.371727
+MCH-005,Bhagat-Ramakrishnan Ltd,Travel,0.09,ACTIVE,2025-07-07 19:44:08.371745
+MCH-006,"Walia, Bath and Mani Digital",Electronics,0.3,ACTIVE,2026-02-12 19:44:08.371762
+MCH-007,"Ratti, Khatri and Jha Hub",Jewelry,0.11,ACTIVE,2026-01-14 19:44:08.371778
+MCH-008,Sanghvi Inc Digital,E-Commerce,0.04,ACTIVE,2026-03-16 19:44:08.371792
+MCH-009,Kapoor-Ramachandran Digital,Jewelry,0.24,ACTIVE,2026-04-12 19:44:08.371834
+MCH-010,Dewan PLC Hub,E-Commerce,0.39,ACTIVE,2025-10-23 19:44:08.371847
+MCH-011,Bhatt Group Store,Cryptocurrency,0.33,ACTIVE,2025-06-22 19:44:08.371858
+MCH-012,De-Shanker Digital,Gambling,0.28,ACTIVE,2026-04-11 19:44:08.371870
+MCH-013,Madan LLC Ltd,Cryptocurrency,0.39,ACTIVE,2026-01-05 19:44:08.371881
+MCH-014,Kothari-Subramanian Store,Travel,0.11,ACTIVE,2025-06-13 19:44:08.371892
+MCH-015,Buch and Sons Digital,Retail,0.15,ACTIVE,2026-01-17 19:44:08.371903
+MCH-016,Jha-Salvi Digital,E-Commerce,0.24,ACTIVE,2026-02-06 19:44:08.371915
+MCH-017,Chawla LLC Ltd,Retail,0.18,ACTIVE,2025-12-17 19:44:08.371925
+MCH-018,Kaur-Chaudhari Ltd,Jewelry,0.34,ACTIVE,2025-04-02 19:44:08.371936
+MCH-019,Kalla LLC Store,Gambling,0.33,ACTIVE,2025-11-24 19:44:08.371946
+MCH-020,Comar-Bajaj Hub,Cryptocurrency,0.03,ACTIVE,2025-07-18 19:44:08.371956
+MCH-021,Lall-Gour Digital,Gambling,0.26,ACTIVE,2025-10-14 19:44:08.371968
+MCH-022,Ratta LLC Hub,Retail,0.11,ACTIVE,2025-12-29 19:44:08.371979
+MCH-023,"Varghese, Mani and Kalita Digital",Travel,0.36,ACTIVE,2025-10-12 19:44:08.371992
+MCH-024,Hegde-Gulati Digital,Gambling,0.4,ACTIVE,2026-02-23 19:44:08.372002
+MCH-025,Bala-Singh Hub,E-Commerce,0.3,ACTIVE,2026-03-09 19:44:08.372012
+MCH-026,Bhandari-Walia Ltd,Retail,0.32,ACTIVE,2025-09-30 19:44:08.372023
+MCH-027,Madan-Bir Store,Travel,0.15,ACTIVE,2025-09-07 19:44:08.372037
+MCH-028,Wagle-Varty Digital,Electronics,0.27,ACTIVE,2026-03-07 19:44:08.372048
+MCH-029,Virk-Hayer Digital,Jewelry,0.04,ACTIVE,2025-09-24 19:44:08.372058
+MCH-030,Devi-Gandhi Ltd,P2P Transfer,0.0,ACTIVE,2025-04-30 19:44:08.372069
+MCH-031,Khalsa Ltd Digital,Retail,0.2,ACTIVE,2026-03-11 19:44:08.372080
+MCH-032,Saraf Group Digital,Gambling,0.06,ACTIVE,2025-04-09 19:44:08.372090
+MCH-033,"Handa, Swamy and Chakrabarti Ltd",Electronics,0.24,ACTIVE,2025-08-27 19:44:08.372103
+MCH-034,Virk-Dave Store,E-Commerce,0.37,ACTIVE,2025-11-28 19:44:08.372114
+MCH-035,Ray PLC Ltd,Electronics,0.1,ACTIVE,2025-07-18 19:44:08.372125
+MCH-036,Joshi-Seth Store,E-Commerce,0.29,ACTIVE,2026-03-30 19:44:08.372135
+MCH-037,Dubey and Sons Ltd,Retail,0.26,ACTIVE,2025-07-27 19:44:08.372146
+MCH-038,Loyal Inc Ltd,Cryptocurrency,0.21,ACTIVE,2025-06-28 19:44:08.372156
+MCH-039,"Bakshi, Singh and Mannan Hub",Gambling,0.37,ACTIVE,2025-04-13 19:44:08.372171
+MCH-040,"Wadhwa, Sahni and Mane Ltd",Cryptocurrency,0.16,ACTIVE,2025-05-26 19:44:08.372184
+MCH-041,"Sule, Mani and Date Digital",P2P Transfer,0.36,ACTIVE,2025-09-15 19:44:08.372196
+MCH-042,Kalita Group Store,Gambling,0.09,ACTIVE,2025-11-12 19:44:08.372207
+MCH-043,Bal-Bhalla Store,Gambling,0.24,ACTIVE,2026-05-01 19:44:08.372217
+MCH-044,"Chowdhury, Ravi and Bobal Store",Electronics,0.09,ACTIVE,2026-04-18 19:44:08.372231
+MCH-045,Thakkar-Balasubramanian Digital,E-Commerce,0.21,ACTIVE,2025-12-13 19:44:08.372242
+MCH-046,"Chander, Chander and Master Hub",Gambling,0.22,ACTIVE,2025-04-29 19:44:08.372260
+MCH-047,Bakshi LLC Hub,Gambling,0.31,ACTIVE,2025-10-08 19:44:08.372271
+MCH-048,Srinivas-Issac Ltd,E-Commerce,0.04,ACTIVE,2025-09-26 19:44:08.372283
+MCH-049,"Chaudhari, Lalla and Johal Digital",Travel,0.16,ACTIVE,2025-04-26 19:44:08.372295
+MCH-050,Char-Doctor Store,E-Commerce,0.02,ACTIVE,2025-04-27 19:44:08.372305
+MCH-051,"Krishna, Reddy and Vig Digital",E-Commerce,0.1,ACTIVE,2026-01-27 19:44:08.372318
+MCH-052,Sha Ltd Hub,Retail,0.17,ACTIVE,2025-12-13 19:44:08.372328
+MCH-053,"Bahl, Ramachandran and Luthra Hub",Gambling,0.35,ACTIVE,2026-03-27 19:44:08.372340
+MCH-054,"Desai, Kade and Kala Hub",E-Commerce,0.02,ACTIVE,2025-08-01 19:44:08.372354
+MCH-055,Kulkarni-Kuruvilla Store,E-Commerce,0.37,ACTIVE,2026-01-03 19:44:08.372364
+MCH-056,"Dutt, Yogi and Jayaraman Ltd",Travel,0.19,ACTIVE,2026-01-15 19:44:08.372376
+MCH-057,Behl LLC Hub,Electronics,0.07,ACTIVE,2026-05-03 19:44:08.372385
+MCH-058,Saran PLC Hub,Cryptocurrency,0.37,ACTIVE,2025-09-14 19:44:08.372396
+MCH-059,Venkataraman Group Digital,Travel,0.28,ACTIVE,2025-04-25 19:44:08.372406
+MCH-060,Sandal Group Hub,Retail,0.08,ACTIVE,2026-01-13 19:44:08.372416
+MCH-061,"Karnik, Bala and Sridhar Store",Electronics,0.3,ACTIVE,2026-04-05 19:44:08.372429
+MCH-062,"Boase, Amble and Walia Store",P2P Transfer,0.2,ACTIVE,2025-08-06 19:44:08.372442
+MCH-063,Bumb-Ray Ltd,Electronics,0.38,ACTIVE,2026-03-24 19:44:08.372452
+MCH-064,Char Ltd Ltd,E-Commerce,0.24,ACTIVE,2025-05-24 19:44:08.372461
+MCH-065,Bose-Bhattacharyya Ltd,Travel,0.05,ACTIVE,2025-07-17 19:44:08.372472
+MCH-066,"Upadhyay, Sachdeva and Iyer Ltd",Electronics,0.25,ACTIVE,2025-10-02 19:44:08.372486
+MCH-067,"Kashyap, Sibal and Bhagat Digital",Cryptocurrency,0.08,ACTIVE,2025-05-03 19:44:08.372497
+MCH-068,Sahota and Sons Digital,Gambling,0.11,ACTIVE,2026-02-26 19:44:08.372508
+MCH-069,Bhardwaj-Thakur Digital,P2P Transfer,0.13,ACTIVE,2025-04-15 19:44:08.372518
+MCH-070,"Devan, Tripathi and Sastry Store",Electronics,0.18,ACTIVE,2025-07-20 19:44:08.372530
+MCH-071,"Ratta, Sen and Sarkar Store",E-Commerce,0.22,ACTIVE,2025-08-18 19:44:08.372544
+MCH-072,Chakraborty and Sons Digital,Retail,0.37,ACTIVE,2026-03-30 19:44:08.372555
+MCH-073,Vala-Shenoy Ltd,Jewelry,0.11,ACTIVE,2025-09-22 19:44:08.372565
+MCH-074,Korpal Ltd Digital,Electronics,0.27,ACTIVE,2025-07-25 19:44:08.372575
+MCH-075,Sarin-Basu Digital,E-Commerce,0.38,ACTIVE,2026-02-25 19:44:08.372585
+MCH-076,Sangha-Dhingra Digital,E-Commerce,0.36,ACTIVE,2025-04-19 19:44:08.372595
+MCH-077,Halder-Mall Ltd,Cryptocurrency,0.11,ACTIVE,2026-01-17 19:44:08.372606
+MCH-078,Upadhyay LLC Digital,Gambling,0.27,ACTIVE,2025-12-20 19:44:08.372617
+MCH-079,"Gopal, Ganesan and Subramanian Hub",Cryptocurrency,0.36,ACTIVE,2026-04-08 19:44:08.372630
+MCH-080,"Garde, Sethi and Khosla Store",Travel,0.33,ACTIVE,2026-04-12 19:44:08.372651
+MCH-081,"Grewal, Kata and Chatterjee Store",Jewelry,0.31,ACTIVE,2025-06-12 19:44:08.372665
+MCH-082,"Choudhary, Chaudhary and Goswami Digital",Retail,0.3,ACTIVE,2025-07-26 19:44:08.372678
+MCH-083,Mangat-Dixit Hub,Electronics,0.04,ACTIVE,2025-05-16 19:44:08.372689
+MCH-084,Raj-Bahri Ltd,Electronics,0.33,ACTIVE,2025-07-10 19:44:08.372699
+MCH-085,Tailor-Ratta Ltd,Travel,0.05,ACTIVE,2025-11-28 19:44:08.372709
+MCH-086,"Sen, Khalsa and Sengupta Digital",Electronics,0.36,ACTIVE,2026-01-17 19:44:08.372723
+MCH-087,"Dash, Thaman and Shroff Ltd",E-Commerce,0.14,ACTIVE,2025-07-22 19:44:08.372737
+MCH-088,"Din, Choudhary and Sem Hub",Retail,0.37,ACTIVE,2026-01-03 19:44:08.372749
+MCH-089,"Seth, Chanda and Kanda Ltd",Retail,0.35,ACTIVE,2026-04-22 19:44:08.372761
+MCH-090,Ganesh PLC Ltd,Jewelry,0.31,ACTIVE,2025-10-06 19:44:08.372771
+MCH-091,"Sani, Suri and Rau Ltd",Cryptocurrency,0.06,ACTIVE,2025-05-10 19:44:08.372785
+MCH-092,Choudhary-Grover Store,Travel,0.35,ACTIVE,2025-09-06 19:44:08.372796
+MCH-093,Sangha Ltd Ltd,Gambling,0.33,ACTIVE,2025-09-11 19:44:08.372827
+MCH-094,Sarin-Sangha Digital,Cryptocurrency,0.33,ACTIVE,2026-01-08 19:44:08.372839
+MCH-095,"Sankar, Mangat and Lall Ltd",Electronics,0.26,ACTIVE,2025-10-12 19:44:08.372851
+MCH-096,Tandon-Bandi Digital,Cryptocurrency,0.35,ACTIVE,2025-04-04 19:44:08.372862
+MCH-097,Dada Group Digital,Jewelry,0.26,ACTIVE,2025-10-12 19:44:08.372872
+MCH-098,"Baral, Soni and Batta Digital",Electronics,0.05,ACTIVE,2025-12-22 19:44:08.372884
+MCH-099,Bains-Varghese Ltd,Cryptocurrency,0.02,ACTIVE,2025-07-03 19:44:08.372894
+MCH-100,Chakrabarti-Mammen Hub,Jewelry,0.29,ACTIVE,2025-11-25 19:44:08.372904
+MCH-101,Bhandari PLC Hub,E-Commerce,0.15,ACTIVE,2025-07-13 19:44:08.372914
+MCH-102,Dubey-Dasgupta Ltd,Cryptocurrency,0.02,ACTIVE,2025-09-23 19:44:08.372925
+MCH-103,Sachdev-Bumb Store,Gambling,0.15,ACTIVE,2026-03-30 19:44:08.372935
+MCH-104,Baria-Tara Digital,Jewelry,0.27,ACTIVE,2026-03-02 19:44:08.372946
+MCH-105,Khosla-Tata Digital,Cryptocurrency,0.27,ACTIVE,2025-11-18 19:44:08.372957
+MCH-106,Golla Inc Hub,Cryptocurrency,0.22,ACTIVE,2026-01-26 19:44:08.372967
+MCH-107,"Jaggi, Comar and Sem Hub",Travel,0.27,ACTIVE,2026-02-04 19:44:08.372980
+MCH-108,Bal Inc Digital,Travel,0.22,ACTIVE,2026-05-04 19:44:08.372991
+MCH-109,Walla-Karnik Digital,Cryptocurrency,0.08,ACTIVE,2025-07-12 19:44:08.373000
+MCH-110,"Kala, Bora and Khanna Digital",P2P Transfer,0.18,ACTIVE,2025-05-24 19:44:08.373014
+MCH-111,Ganesh-Khanna Ltd,P2P Transfer,0.32,ACTIVE,2025-04-23 19:44:08.373024
+MCH-112,"Kapadia, Reddy and Ramaswamy Ltd",E-Commerce,0.11,ACTIVE,2025-05-30 19:44:08.373036
+MCH-113,Raju PLC Digital,E-Commerce,0.33,ACTIVE,2025-04-15 19:44:08.373047
+MCH-114,Sule-Bhattacharyya Ltd,Cryptocurrency,0.09,ACTIVE,2026-01-23 19:44:08.373058
+MCH-115,"Handa, Bir and Kaur Ltd",Electronics,0.02,ACTIVE,2025-09-03 19:44:08.373070
+MCH-116,Kalla LLC Store,P2P Transfer,0.17,ACTIVE,2025-06-16 19:44:08.373080
+MCH-117,Raju-Biswas Ltd,Travel,0.2,ACTIVE,2025-12-31 19:44:08.373090
+MCH-118,Loke-Karan Ltd,Electronics,0.36,ACTIVE,2025-04-05 19:44:08.373101
+MCH-119,"Bandi, Ray and Shankar Store",Travel,0.09,ACTIVE,2025-05-13 19:44:08.373113
+MCH-120,"Varghese, Balasubramanian and Kala Hub",Electronics,0.22,ACTIVE,2026-03-03 19:44:08.373126
+MCH-121,"Thaker, Gara and Khanna Hub",Retail,0.32,ACTIVE,2025-05-28 19:44:08.373138
+MCH-122,Shan-Goswami Digital,P2P Transfer,0.25,ACTIVE,2025-05-01 19:44:08.373148
+MCH-123,"Ray, Thaman and Bhatnagar Hub",P2P Transfer,0.36,ACTIVE,2025-04-19 19:44:08.373161
+MCH-124,Apte-Rattan Hub,P2P Transfer,0.1,ACTIVE,2025-12-29 19:44:08.373170
+MCH-125,Tella-Issac Digital,P2P Transfer,0.25,ACTIVE,2025-12-15 19:44:08.373182
+MCH-126,"Mandal, Lall and Sastry Hub",E-Commerce,0.29,ACTIVE,2026-01-04 19:44:08.373194
+MCH-127,Shetty-Bail Digital,Jewelry,0.13,ACTIVE,2025-08-01 19:44:08.373204
+MCH-128,Zacharia-Borra Store,Retail,0.06,ACTIVE,2025-10-20 19:44:08.373214
+MCH-129,Gill Group Ltd,Gambling,0.03,ACTIVE,2025-10-08 19:44:08.373224
+MCH-130,Gara-Kakar Digital,P2P Transfer,0.17,ACTIVE,2026-01-19 19:44:08.373501
+MCH-131,"Dhaliwal, Sule and Zacharia Hub",Travel,0.36,ACTIVE,2025-07-09 19:44:08.373523
+MCH-132,"Bhatia, Agarwal and Chandran Store",Travel,0.19,ACTIVE,2025-11-05 19:44:08.373537
+MCH-133,Kakar-Sahota Digital,Travel,0.34,ACTIVE,2025-10-02 19:44:08.373548
+MCH-134,Sridhar-Taneja Ltd,P2P Transfer,0.09,ACTIVE,2025-09-23 19:44:08.373559
+MCH-135,Soni Inc Hub,Electronics,0.16,ACTIVE,2025-05-27 19:44:08.373569
+MCH-136,"Zacharia, Dugar and Gala Hub",Retail,0.34,ACTIVE,2026-02-28 19:44:08.373582
+MCH-137,Rattan and Sons Store,Travel,0.24,ACTIVE,2025-05-30 19:44:08.373592
+MCH-138,Mann-Yogi Store,E-Commerce,0.26,ACTIVE,2026-02-24 19:44:08.373603
+MCH-139,Raja Group Hub,Retail,0.02,ACTIVE,2025-10-22 19:44:08.373612
+MCH-140,Ramesh Ltd Digital,Gambling,0.18,ACTIVE,2025-11-13 19:44:08.373623
+MCH-141,Karnik Group Hub,Cryptocurrency,0.3,ACTIVE,2025-10-01 19:44:08.373633
+MCH-142,Mandal LLC Digital,E-Commerce,0.19,ACTIVE,2025-04-16 19:44:08.373643
+MCH-143,Biswas Group Store,Jewelry,0.09,ACTIVE,2026-03-30 19:44:08.373653
+MCH-144,Thaker-Banik Store,Electronics,0.38,ACTIVE,2026-01-22 19:44:08.373664
+MCH-145,Yadav PLC Store,Retail,0.1,ACTIVE,2025-09-04 19:44:08.373674
+MCH-146,Chokshi LLC Store,Gambling,0.19,ACTIVE,2025-12-24 19:44:08.373684
+MCH-147,Banerjee-Srinivas Digital,Retail,0.24,ACTIVE,2025-04-17 19:44:08.373694
+MCH-148,Ganesan Group Store,Retail,0.39,ACTIVE,2026-03-10 19:44:08.373704
+MCH-149,Gera-Sastry Store,Cryptocurrency,0.23,ACTIVE,2025-10-24 19:44:08.373714
+MCH-150,Gala LLC Hub,Gambling,0.03,ACTIVE,2025-05-16 19:44:08.373725
+MCH-151,Mammen-Bhasin Ltd,E-Commerce,0.28,ACTIVE,2025-12-01 19:44:08.373734
+MCH-152,Chaudry-Bir Store,Electronics,0.14,ACTIVE,2025-09-27 19:44:08.373746
+MCH-153,Hegde LLC Digital,E-Commerce,0.2,ACTIVE,2025-11-11 19:44:08.373756
+MCH-154,Wadhwa-Choudhry Store,Travel,0.33,ACTIVE,2026-03-11 19:44:08.373766
+MCH-155,Bal LLC Hub,Jewelry,0.25,ACTIVE,2025-09-11 19:44:08.373776
+MCH-156,Sule-Amble Ltd,Travel,0.07,ACTIVE,2025-08-10 19:44:08.373787
+MCH-157,"Dada, Ben and Barad Digital",P2P Transfer,0.19,ACTIVE,2025-04-25 19:44:08.373822
+MCH-158,"Manda, Sangha and Sen Digital",Jewelry,0.34,ACTIVE,2026-03-21 19:44:08.373836
+MCH-159,Kamdar Inc Digital,P2P Transfer,0.1,ACTIVE,2025-09-09 19:44:08.373846
+MCH-160,Manda and Sons Hub,Jewelry,0.01,ACTIVE,2025-11-19 19:44:08.373856
+MCH-161,"Sahni, Ray and Bava Ltd",P2P Transfer,0.08,ACTIVE,2025-12-23 19:44:08.373869
+MCH-162,Solanki-Koshy Digital,Cryptocurrency,0.35,ACTIVE,2025-05-10 19:44:08.373879
+MCH-163,"Mandal, Badami and Gopal Digital",Electronics,0.21,ACTIVE,2026-01-27 19:44:08.373892
+MCH-164,Jaggi PLC Store,Gambling,0.29,ACTIVE,2025-08-27 19:44:08.373903
+MCH-165,Sandhu-Bala Ltd,P2P Transfer,0.26,ACTIVE,2025-08-26 19:44:08.373913
+MCH-166,Hans Ltd Hub,Electronics,0.04,ACTIVE,2026-01-11 19:44:08.373923
+MCH-167,Thakkar-Tailor Hub,Gambling,0.12,ACTIVE,2025-07-11 19:44:08.373933
+MCH-168,Ravel Ltd Digital,P2P Transfer,0.22,ACTIVE,2025-11-09 19:44:08.373942
+MCH-169,Ramakrishnan-Rout Hub,Jewelry,0.14,ACTIVE,2025-09-14 19:44:08.373952
+MCH-170,Raja and Sons Digital,Cryptocurrency,0.1,ACTIVE,2026-03-04 19:44:08.373962
+MCH-171,"Sachdev, Upadhyay and Sundaram Ltd",Jewelry,0.05,ACTIVE,2025-08-03 19:44:08.373974
+MCH-172,Chakraborty-Khosla Ltd,Gambling,0.09,ACTIVE,2025-08-30 19:44:08.373985
+MCH-173,Dutta-Arora Digital,Cryptocurrency,0.39,ACTIVE,2026-01-25 19:44:08.373995
+MCH-174,"Chandra, Contractor and Sidhu Digital",Gambling,0.14,ACTIVE,2025-12-01 19:44:08.374010
+MCH-175,Lalla Inc Store,Retail,0.11,ACTIVE,2026-04-07 19:44:08.374020
+MCH-176,Dada-Toor Digital,Retail,0.26,ACTIVE,2025-04-14 19:44:08.374031
+MCH-177,"Butala, Rana and Ghosh Hub",E-Commerce,0.35,ACTIVE,2025-07-15 19:44:08.374043
+MCH-178,Varty Inc Digital,P2P Transfer,0.19,ACTIVE,2025-11-11 19:44:08.374053
+MCH-179,Kamdar-Desai Ltd,Electronics,0.1,ACTIVE,2025-09-02 19:44:08.374063
+MCH-180,"Tara, Dayal and Seth Store",E-Commerce,0.16,ACTIVE,2026-03-28 19:44:08.374075
+MCH-181,Sheth Group Store,Retail,0.06,ACTIVE,2025-07-20 19:44:08.374086
+MCH-182,Ahuja-Rout Digital,E-Commerce,0.4,ACTIVE,2026-03-05 19:44:08.374096
+MCH-183,Lad and Sons Hub,Gambling,0.31,ACTIVE,2025-10-22 19:44:08.374108
+MCH-184,Mani Inc Hub,P2P Transfer,0.12,ACTIVE,2025-07-07 19:44:08.374118
+MCH-185,Gupta Inc Hub,Cryptocurrency,0.23,ACTIVE,2026-04-04 19:44:08.374129
+MCH-186,Raju PLC Store,Gambling,0.25,ACTIVE,2025-12-20 19:44:08.374139
+MCH-187,Gera and Sons Store,Retail,0.1,ACTIVE,2025-07-26 19:44:08.374149
+MCH-188,Deep PLC Store,Retail,0.0,ACTIVE,2025-09-16 19:44:08.374158
+MCH-189,"Krishna, Datta and Agrawal Hub",Cryptocurrency,0.01,ACTIVE,2025-12-08 19:44:08.374173
+MCH-190,"Cheema, Kata and Khare Digital",P2P Transfer,0.03,ACTIVE,2026-01-05 19:44:08.374186
+MCH-191,Chanda-Desai Digital,Gambling,0.17,ACTIVE,2025-07-30 19:44:08.374197
+MCH-192,"Kaul, Bali and Bajaj Ltd",Retail,0.36,ACTIVE,2026-02-21 19:44:08.374209
+MCH-193,Hari and Sons Store,Electronics,0.07,ACTIVE,2025-11-28 19:44:08.374219
+MCH-194,"Mani, Khatri and Ahluwalia Digital",P2P Transfer,0.05,ACTIVE,2025-05-17 19:44:08.374232
+MCH-195,Chakrabarti Ltd Digital,Travel,0.38,ACTIVE,2025-08-21 19:44:08.374242
+MCH-196,"Sundaram, Vohra and Goda Hub",P2P Transfer,0.03,ACTIVE,2026-04-14 19:44:08.374255
+MCH-197,Gupta PLC Hub,Jewelry,0.24,ACTIVE,2026-04-21 19:44:08.374265
+MCH-198,"Gour, Sami and Bumb Store",Gambling,0.38,ACTIVE,2025-07-14 19:44:08.374278
+MCH-199,"Comar, Sahni and Ganguly Store",Cryptocurrency,0.23,ACTIVE,2025-04-09 19:44:08.374291
+MCH-200,Mahal-Buch Ltd,P2P Transfer,0.21,ACTIVE,2025-09-20 19:44:08.374301
+MCH-201,"Kuruvilla, Kadakia and Behl Digital",Retail,0.4,ACTIVE,2025-09-23 19:44:08.374318
+MCH-202,Sant LLC Hub,E-Commerce,0.19,ACTIVE,2025-10-07 19:44:08.374328
+MCH-203,Halder-Dass Digital,Jewelry,0.27,ACTIVE,2026-02-11 19:44:08.374339
+MCH-204,Lalla-Bhakta Digital,Travel,0.28,ACTIVE,2025-12-08 19:44:08.374349
+MCH-205,Buch-Khare Hub,Electronics,0.18,ACTIVE,2025-11-24 19:44:08.374359
+MCH-206,"Chhabra, Dey and Rajan Digital",Jewelry,0.05,ACTIVE,2025-04-04 19:44:08.374371
+MCH-207,"Master, Sahota and Sharma Hub",Electronics,0.26,ACTIVE,2025-07-31 19:44:08.374384
+MCH-208,"Sodhi, Swaminathan and Lalla Hub",Travel,0.02,ACTIVE,2025-08-12 19:44:08.374397
+MCH-209,"Brar, Bhatnagar and Behl Digital",P2P Transfer,0.25,ACTIVE,2025-04-10 19:44:08.374409
+MCH-210,Ahluwalia-Choudhry Store,Gambling,0.11,ACTIVE,2026-02-26 19:44:08.374419
+MCH-211,"Kari, Goyal and Sibal Digital",P2P Transfer,0.35,ACTIVE,2025-08-29 19:44:08.374431
+MCH-212,Chakraborty LLC Store,Electronics,0.39,ACTIVE,2025-06-27 19:44:08.374441
+MCH-213,"Gandhi, Loyal and Goyal Ltd",Retail,0.12,ACTIVE,2026-04-27 19:44:08.374454
+MCH-214,Sastry and Sons Hub,E-Commerce,0.09,ACTIVE,2026-03-07 19:44:08.374464
+MCH-215,Som PLC Hub,E-Commerce,0.26,ACTIVE,2026-02-15 19:44:08.374474
+MCH-216,Kala-Bajaj Hub,Cryptocurrency,0.2,ACTIVE,2025-12-16 19:44:08.374484
+MCH-217,Sahni-Ravel Hub,P2P Transfer,0.39,ACTIVE,2025-12-31 19:44:08.374496
+MCH-218,"Soni, Sampath and Zacharia Hub",Retail,0.15,ACTIVE,2025-07-02 19:44:08.374509
+MCH-219,"Andra, Brar and Ghose Ltd",E-Commerce,0.11,ACTIVE,2025-10-04 19:44:08.374520
+MCH-220,Kurian-Chawla Digital,Cryptocurrency,0.33,ACTIVE,2025-12-11 19:44:08.374532
+MCH-221,"Toor, Venkataraman and Bhat Digital",P2P Transfer,0.35,ACTIVE,2025-09-18 19:44:08.374544
+MCH-222,"Iyer, Dara and Dasgupta Hub",Jewelry,0.13,ACTIVE,2025-04-09 19:44:08.374557
+MCH-223,"Kala, Handa and Kibe Hub",P2P Transfer,0.37,ACTIVE,2026-01-28 19:44:08.374569
+MCH-224,"Chhabra, Shetty and Din Ltd",Travel,0.09,ACTIVE,2025-04-02 19:44:08.374582
+MCH-225,"Master, Sunder and Jayaraman Hub",Electronics,0.13,ACTIVE,2025-09-04 19:44:08.374595
+MCH-226,"Som, Ahluwalia and Varty Hub",Travel,0.4,ACTIVE,2025-06-05 19:44:08.374607
+MCH-227,Khatri PLC Ltd,P2P Transfer,0.39,ACTIVE,2026-03-01 19:44:08.374618
+MCH-228,"Yohannan, Dubey and Dave Digital",E-Commerce,0.35,ACTIVE,2025-09-21 19:44:08.374630
+MCH-229,Sridhar-Samra Store,P2P Transfer,0.01,ACTIVE,2026-02-20 19:44:08.374640
+MCH-230,Johal and Sons Hub,Retail,0.03,ACTIVE,2025-03-30 19:44:08.374658
+MCH-231,"Gupta, Rege and Buch Digital",Jewelry,0.25,ACTIVE,2025-10-13 19:44:08.374672
+MCH-232,Ramaswamy Ltd Store,Jewelry,0.34,ACTIVE,2025-08-04 19:44:08.374682
+MCH-233,"Ratta, Bail and Kala Hub",Jewelry,0.25,ACTIVE,2025-04-11 19:44:08.374693
+MCH-234,"Balan, Bava and Kumar Hub",Electronics,0.25,ACTIVE,2026-01-04 19:44:08.374706
+MCH-235,Raj Ltd Digital,Gambling,0.3,ACTIVE,2025-09-24 19:44:08.374715
+MCH-236,Bali-Mand Store,E-Commerce,0.18,ACTIVE,2025-05-14 19:44:08.374727
+MCH-237,"Chaudhari, Kadakia and Dalal Digital",Electronics,0.02,ACTIVE,2026-04-06 19:44:08.374739
+MCH-238,Konda-Upadhyay Digital,Jewelry,0.15,ACTIVE,2026-02-19 19:44:08.374749
+MCH-239,"Sunder, Ramakrishnan and Dara Ltd",Travel,0.23,ACTIVE,2026-02-01 19:44:08.374762
+MCH-240,Saini PLC Ltd,Retail,0.03,ACTIVE,2025-10-21 19:44:08.374772
+MCH-241,"Walla, Saha and Cherian Ltd",P2P Transfer,0.37,ACTIVE,2026-02-20 19:44:08.374784
+MCH-242,Khanna Group Ltd,P2P Transfer,0.26,ACTIVE,2025-09-11 19:44:08.374795
+MCH-243,"Mani, Lad and Rama Digital",Electronics,0.36,ACTIVE,2025-09-08 19:44:08.374823
+MCH-244,Choudhry-Bahl Digital,Retail,0.03,ACTIVE,2025-11-09 19:44:08.374833
+MCH-245,Anne-Samra Digital,Travel,0.28,ACTIVE,2025-09-13 19:44:08.374844
+MCH-246,Goswami Ltd Digital,Gambling,0.4,ACTIVE,2025-08-30 19:44:08.374854
+MCH-247,"Chaudhary, Vig and Sachdev Store",Gambling,0.15,ACTIVE,2025-11-02 19:44:08.374866
+MCH-248,"Bakshi, Wadhwa and Sethi Digital",Cryptocurrency,0.01,ACTIVE,2025-06-01 19:44:08.374879
+MCH-249,"Sathe, Shan and Date Hub",Cryptocurrency,0.0,ACTIVE,2025-05-18 19:44:08.374892
+MCH-250,Handa-Agarwal Store,P2P Transfer,0.33,ACTIVE,2025-12-09 19:44:08.374901
+MCH-251,Goda-Ramachandran Ltd,Jewelry,0.09,ACTIVE,2026-01-27 19:44:08.374911
+MCH-252,"Chaudhry, Ramanathan and Karan Digital",Retail,0.25,ACTIVE,2025-06-17 19:44:08.374924
+MCH-253,"Goyal, Sen and Bansal Store",Cryptocurrency,0.32,ACTIVE,2026-04-17 19:44:08.374936
+MCH-254,"Cherian, Thaker and Kurian Digital",Retail,0.04,ACTIVE,2025-12-04 19:44:08.374948
+MCH-255,Dhingra LLC Digital,Travel,0.07,ACTIVE,2026-02-26 19:44:08.374957
+MCH-256,Bains-Kala Digital,Cryptocurrency,0.33,ACTIVE,2025-12-24 19:44:08.374968
+MCH-257,Kalla Ltd Hub,Cryptocurrency,0.3,ACTIVE,2025-11-12 19:44:08.374977
+MCH-258,Deo-Seshadri Store,P2P Transfer,0.39,ACTIVE,2026-02-21 19:44:08.374988
+MCH-259,"Andra, Sachdeva and Warrior Ltd",Travel,0.39,ACTIVE,2025-07-23 19:44:08.375001
+MCH-260,Sood-Halder Digital,E-Commerce,0.32,ACTIVE,2026-04-27 19:44:08.375012
+MCH-261,Setty Group Digital,E-Commerce,0.18,ACTIVE,2025-05-25 19:44:08.375023
+MCH-262,Ganguly PLC Digital,Travel,0.33,ACTIVE,2025-10-26 19:44:08.375033
+MCH-263,Arya and Sons Store,Gambling,0.19,ACTIVE,2025-06-21 19:44:08.375044
+MCH-264,Chokshi LLC Digital,Gambling,0.26,ACTIVE,2025-06-13 19:44:08.375054
+MCH-265,Bala-Doctor Hub,Cryptocurrency,0.26,ACTIVE,2026-03-06 19:44:08.375064
+MCH-266,Ahluwalia-Halder Ltd,Electronics,0.38,ACTIVE,2025-11-30 19:44:08.375074
+MCH-267,"Kapadia, Ghose and Datta Hub",E-Commerce,0.04,ACTIVE,2025-08-02 19:44:08.375086
+MCH-268,Dar-Raju Ltd,Travel,0.18,ACTIVE,2025-05-26 19:44:08.375096
+MCH-269,"Madan, Salvi and Balakrishnan Hub",Retail,0.35,ACTIVE,2025-06-03 19:44:08.375109
+MCH-270,Khanna PLC Store,P2P Transfer,0.25,ACTIVE,2025-12-12 19:44:08.375120
+MCH-271,Sem Ltd Store,Jewelry,0.09,ACTIVE,2025-09-19 19:44:08.375130
+MCH-272,Saini-Taneja Ltd,Jewelry,0.04,ACTIVE,2025-05-18 19:44:08.375140
+MCH-273,Doctor and Sons Digital,Jewelry,0.02,ACTIVE,2025-12-14 19:44:08.375150
+MCH-274,Sanghvi-Tiwari Ltd,E-Commerce,0.38,ACTIVE,2025-09-14 19:44:08.375161
+MCH-275,"Chahal, Dixit and Behl Store",Gambling,0.26,ACTIVE,2025-07-03 19:44:08.375173
+MCH-276,Kashyap Group Store,Electronics,0.31,ACTIVE,2025-12-31 19:44:08.375183
+MCH-277,Kapur PLC Ltd,Gambling,0.03,ACTIVE,2025-04-08 19:44:08.375193
+MCH-278,Venkatesh Ltd Ltd,Gambling,0.33,ACTIVE,2026-01-05 19:44:08.375203
+MCH-279,Dayal Group Digital,Retail,0.32,ACTIVE,2025-07-03 19:44:08.375213
+MCH-280,Gara Inc Store,Cryptocurrency,0.34,ACTIVE,2026-02-19 19:44:08.375223
+MCH-281,Gera Ltd Ltd,Cryptocurrency,0.32,ACTIVE,2026-03-09 19:44:08.375234
+MCH-282,Chacko Group Store,Retail,0.01,ACTIVE,2026-01-03 19:44:08.375244
+MCH-283,Sankaran-Baria Digital,Electronics,0.07,ACTIVE,2026-04-08 19:44:08.375255
+MCH-284,"Chhabra, Kumer and Bala Ltd",Travel,0.21,ACTIVE,2025-04-18 19:44:08.375266
+MCH-285,Manne-Shah Store,P2P Transfer,0.18,ACTIVE,2025-10-31 19:44:08.375277
+MCH-286,Acharya-Chad Store,P2P Transfer,0.2,ACTIVE,2025-06-24 19:44:08.375287
+MCH-287,Keer and Sons Store,Cryptocurrency,0.18,ACTIVE,2026-04-19 19:44:08.375297
+MCH-288,"Sunder, Srinivas and Chakrabarti Store",P2P Transfer,0.34,ACTIVE,2025-09-28 19:44:08.375311
+MCH-289,Varma-Bhardwaj Store,P2P Transfer,0.28,ACTIVE,2025-09-19 19:44:08.375321
+MCH-290,Bhatti-Deshmukh Store,E-Commerce,0.13,ACTIVE,2026-02-18 19:44:08.375331
+MCH-291,"Saran, Taneja and Kanda Store",Retail,0.11,ACTIVE,2025-06-14 19:44:08.375343
+MCH-292,Malhotra-Sankar Digital,Travel,0.4,ACTIVE,2025-08-06 19:44:08.375354
+MCH-293,"Divan, Kothari and Garde Digital",P2P Transfer,0.2,ACTIVE,2025-09-26 19:44:08.375366
+MCH-294,Thaman PLC Store,E-Commerce,0.34,ACTIVE,2025-06-05 19:44:08.375376
+MCH-295,"Kota, Khanna and Bumb Ltd",Travel,0.18,ACTIVE,2026-01-08 19:44:08.375388
+MCH-296,"Chakraborty, Mahajan and Kanda Hub",Jewelry,0.33,ACTIVE,2025-10-12 19:44:08.375400
+MCH-297,"Mane, Sur and Bera Hub",E-Commerce,0.13,ACTIVE,2025-11-25 19:44:08.375411
+MCH-298,"Chakraborty, Golla and Korpal Digital",Jewelry,0.38,ACTIVE,2025-05-18 19:44:08.375424
+MCH-299,Konda LLC Hub,E-Commerce,0.04,ACTIVE,2026-03-22 19:44:08.375433
+MCH-300,"Bhakta, Korpal and Sodhi Store",Travel,0.04,ACTIVE,2025-04-21 19:44:08.375448
+MCH-R1-COLL,Hive Cashouts Ltd,P2P Transfer,0.75,ACTIVE,2026-08-02 19:44:08.604762
+MCH-R4-COLL,Royal Wins Gaming,Gambling,0.89,ACTIVE,2026-06-28 19:44:08.610788

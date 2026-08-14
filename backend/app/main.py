@@ -29,9 +29,14 @@ from .services.pdf_generator import generate_investigation_pdf
 app = FastAPI(title="FRAUDHIVE API", version="1.0.0")
 
 # Enable CORS
+origins = [
+    "https://fraudhive.vercel.app",
+    "http://localhost:3000",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
